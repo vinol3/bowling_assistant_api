@@ -5,7 +5,6 @@ from datetime import datetime, timezone
 
 def analyze_video_file(video_path: Path) -> dict:
     return {
-        "createdAt": datetime.now(timezone.utc).isoformat(),
         "launchAngle": round(random.uniform(-5, 10), 2),
         "impactAngle": round(random.uniform(-10, 10), 2),
         "launchSpeed": round(random.uniform(20, 35), 2),
